@@ -1,0 +1,209 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+#app {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap; /* Allow items to wrap on smaller screens */
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+nav a {
+  padding: 0.5rem 1rem;
+  border: 1px solid #646cff;
+  border-radius: 8px;
+  transition: background-color 0.25s;
+  text-align: center; /* Center text in nav links */
+}
+
+nav a:hover {
+  background-color: #646cff;
+  color: white;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column; /* Stack navigation items vertically */
+    align-items: center;
+  }
+
+  nav a {
+    width: 80%; /* Make nav links take up more width */
+    margin-bottom: 0.5rem; /* Add some space between stacked links */
+  }
+
+  #app {
+    padding: 1rem; /* Reduce padding on smaller screens */
+  }
+}
+
+/* Basic form styling for better accessibility and responsiveness */
+form div {
+  margin-bottom: 1rem;
+}
+
+form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="number"],
+form input[type="date"],
+form select,
+form textarea {
+  width: 100%;
+  padding: 0.8em;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box; /* Include padding and border in the element's total width and height */
+  font-size: 1em;
+}
+
+form button {
+  margin-top: 1rem;
+  padding: 0.8em 1.5em;
+  font-size: 1em;
+}
+
+ul#expense-list, ul#category-list {
+  list-style: none;
+  padding: 0;
+}
+
+ul#expense-list li, ul#category-list li {
+  background-color: #333;
+  margin-bottom: 0.5rem;
+  padding: 1rem;
+  border-radius: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+ul#expense-list li span, ul#category-list li span {
+  flex-grow: 1;
+  text-align: left;
+  margin-right: 1rem;
+}
+
+ul#expense-list li p {
+  flex-basis: 100%; /* Description takes full width */
+  text-align: left;
+  margin-top: 0.5rem;
+  font-size: 0.9em;
+  color: #bbb;
+}
+
+ul#expense-list li button, ul#category-list li button {
+  margin-left: 0.5rem;
+  padding: 0.4em 0.8em;
+  font-size: 0.8em;
+}
+
+/* Chart container styling */
+.charts-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.chart-card {
+  background-color: #333;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 500px; /* Limit chart width */
+  box-sizing: border-box;
+}
+
+.chart-card h3 {
+  margin-top: 0;
+  color: #eee;
+}
+
+@media (min-width: 769px) {
+  .chart-card {
+    width: calc(50% - 1rem); /* Two charts per row on larger screens */
+  }
+}

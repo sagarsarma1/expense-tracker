@@ -89,6 +89,8 @@
 - **FR-003**: Users MUST be able to [key interaction, e.g., "reset their password"]
 - **FR-004**: System MUST [data requirement, e.g., "persist user preferences"]
 - **FR-005**: System MUST [behavior, e.g., "log all security events"]
+- **FR-006**: Code MUST adhere to established coding standards and best practices for readability and maintainability.
+- **FR-007**: User interfaces MUST be intuitive, responsive, and accessible.
 
 *Example of marking unclear requirements:*
 
@@ -113,3 +115,5 @@
 - **SC-002**: [Measurable metric, e.g., "System handles 1000 concurrent users without degradation"]
 - **SC-003**: [User satisfaction metric, e.g., "90% of users successfully complete primary task on first attempt"]
 - **SC-004**: [Business metric, e.g., "Reduce support tickets related to [X] by 50%"]
+- **SC-005**: [Code quality metric, e.g., "Codebase maintains an average cyclomatic complexity of less than 10"]
+- **SC-006**: [User experience metric, e.g., "User task completion time for critical flows is under 30 seconds"]

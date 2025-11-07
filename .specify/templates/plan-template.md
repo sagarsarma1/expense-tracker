@@ -31,7 +31,8 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] Principle VI. Clean Code (NON-NEGOTIABLE): Code MUST be readable, maintainable, and self-documenting.
+- [ ] Principle VII. Delightful User Experience: User interfaces MUST be intuitive, responsive, and aesthetically pleasing.
 
 ## Project Structure
 
